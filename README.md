@@ -26,4 +26,4 @@
 
 ## 制作人
 
-**gpt 6.3astra**
+**OpenAI Codex**
